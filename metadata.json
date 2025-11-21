@@ -1,0 +1,5 @@
+{
+  "name": "Ponimo OrderHub",
+  "description": "A centralized Order Management System (CMS) for Ponimo Kids Wear. Features Super Admin controls, employee management, order tracking, and AI-powered sales insights.",
+  "requestFramePermissions": []
+}
